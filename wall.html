@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>I Love HTML</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+        @font-face {
+            font-family: '256';
+            src: url('/256.otf');
+            font-weight: normal;
+            font-style: normal;
+        }
+
+        body {
+            /* background-color: #21A300; */
+            background-image: url("leaves.bmp");
+            color: #fff;
+            text-align: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+        }
+
+        .header {
+            font-family: "256", monospace;
+            background-color: rgba(0, 0, 0, 0.8);
+            color: #fff;
+            width: 90%;
+            margin-top: 10px;
+            border-radius: 15px;
+            letter-spacing: 0.15em;
+            position: relative;
+        }
+
+        .header h1 {
+            color: #ff0;
+            letter-spacing:0.05em;
+            transform: scaleX(1.7) scaleY(1.5);
+            display: inline-block; /* required so transform behaves properly */
+        }
+
+        .header img {
+            position: absolute;
+            left: 15px;         /* adjust as needed */
+            top: 50%;           /* vertical centering */
+            transform: translateY(-50%);
+            pointer-events: none; /* prevents it blocking clicks */
+            height: 75%;
+            border-radius: 7px;
+        }
+
+        /* .main {   this is not needed and will make strange thing appear
+            background-color: rgba(0, 0, 0, 0.47);
+            padding: 20px;
+            border-radius: 15px;
+            font-family: 'Courier New', monospace;
+        } */
+
+        a {
+            color: #F0F;
+            text-decoration-style: wavy;
+        }
+    </style>
+</head>
+<body>
+<div class="header">
+    <h1>BUTTON WALL</h1>
+    <p></p>
+</div>
+<br/>
+<div class="main">
+    <!-- <a href="https://cyber.dabamos.de/88x31/index.html" target="_blank"><img src="buttons/1.gif"></a> -->
+    <a href="https://cyber.dabamos.de/88x31/index.html" target="_blank"><img src="buttons/1.gif"></a>
+    <a><img src="buttons/2.gif"></a>
+    <a><img src="buttons/3.gif"></a>
+    <a href="https://frogfind.de" target="_blank"><img src="buttons/4.gif"></a>
+    <a><img src="buttons/5.gif"></a>
+    <a><img src="buttons/6.gif"></a>
+    <a href='https://blinkies.cafe' target='_blank'><img src='https://blinkies.cafe/b/display/blinkiesCafe-badge.gif' alt='blinkies.cafe | make your own blinkies!'></a>
+    <img src="/Other images/made_with_windows.gif">
+    <a href="https://webfax.thetvroom.com/"><img src="/Other images/button.gif"></a>
+    <a href="https://www.ebay.co.uk/" target="_blank"><img src="/Other images/ebay3.gif"></a>
+    <a href="https://www.microsoft.com/en-us/edge/"><img src="/Other images/anythingbut.gif"></a>
+    <img src="/Other images/got_html.gif">
+</div>
+</body>
+</html>

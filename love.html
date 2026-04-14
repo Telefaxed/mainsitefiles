@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>I Love HTML</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+        @font-face {
+            font-family: '256';
+            src: url('/256.otf');
+            font-weight: normal;
+            font-style: normal;
+        }
+
+        body {
+            background-image: url("leaves.bmp");
+            color: #fff;
+            text-align: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            letter-spacing: 0.15em;
+            flex-direction: column;
+        }
+
+        .header {
+            font-family: "256", monospace;
+            background-color: rgba(0, 0, 0, 0.8);
+            color: #fff;
+            width: 90%;
+            margin-top: 10px;
+            border-radius: 15px;
+        }
+
+        .header h1 {
+            color: #ff0;
+            letter-spacing:0.05em;
+            transform: scaleX(2) scaleY(1.5); /* makes it twice as wide */
+            display: inline-block; /* required so transform behaves properly */
+        }
+
+        .box {
+            color: #000;
+            font-family: "Courier New", monospace;
+            background-color: #fff;
+            width: 65%;
+            padding: 15px;
+            border-radius: 15px;
+        }
+
+    </style>
+</head>
+<body>
+<div class="header">
+    <h1>I Love HTML</h1>
+    <p>it is the best</p>
+</div>
+<br/>
+    <div class="box">
+        <h2>Hello World</h2>
+        <br/>
+        <p>This Is HTML</p>
+    </div>
+</body>
+</html>

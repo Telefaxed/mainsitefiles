@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>I Love HTML</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+        @font-face {
+            font-family: '256';
+            src: url('/256.otf');
+            font-weight: normal;
+            font-style: normal;
+        }
+
+        body {
+            background-color: #21A300;
+            color: #fff;
+            text-align: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+        }
+
+        .header {
+            font-family: "256", monospace;
+            background-color: rgba(0, 0, 0, 0.8);
+            color: #fff;
+            width: 90%;
+            margin-top: 10px;
+            border-radius: 15px;
+            letter-spacing: 0.15em;
+            position: relative;
+        }
+
+        .header h1 {
+            color: #ff0;
+            letter-spacing:0.05em;
+            transform: scaleX(1.7) scaleY(1.5);
+            display: inline-block; /* required so transform behaves properly */
+        }
+
+        .header img {
+            position: absolute;
+            left: 15px;         /* adjust as needed */
+            top: 50%;           /* vertical centering */
+            transform: translateY(-50%);
+            pointer-events: none; /* prevents it blocking clicks */
+            height: 75%;
+            border-radius: 7px;
+        }
+
+        .main {
+            background-color: rgba(0, 0, 0, 0.47);
+            padding: 20px;
+            border-radius: 15px;
+            font-family: 'Courier New', monospace;
+        }
+
+        a {
+            color: #F0F;
+            text-decoration-style: wavy;
+        }
+    </style>
+</head>
+<body>
+<div class="header">
+    <img src="drive.gif">
+    <h1>Mastering Discs</h1>
+    <p>Optical Media Shenanigans</p>
+</div>
+<br/>
+<div class="main">
+    <h1>CDs</h1>
+    <p>For making CDs, I just use Windows media player legacy.</p>
+    <hr />
+    <h1>VCDs & SVCDs</h1>
+    <p>New technique of Making The Videos 4:3 in I23, then using <a href="https://convert.to.it" target="_blank">Convert To It</a>, Then using DeVeDe NG on the linux laptop to make into a compatible disc and burn.</p>
+    <hr />
+    <h1>DVDs</h1>
+    <p>I Convert the videos into .VOB using DVDflick, then build menus and other features with DVDlab, followed by IMGburn for burning.</p>
+</div>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>I Love HTML</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+        @font-face {
+            font-family: '256';
+            src: url('/256.otf');
+            font-weight: normal;
+            font-style: normal;
+        }
+
+        body {
+            /* background-color: #21A300; */
+            background-image: url("cork.png");
+            color: #fff;
+            text-align: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+        }
+
+        .header {
+            font-family: "256", monospace;
+            background-color: rgba(0, 0, 0, 0.8);
+            color: #fff;
+            width: 90%;
+            margin-top: 10px;
+            border-radius: 15px;
+            letter-spacing: 0.15em;
+            position: relative;
+        }
+
+        .header h1 {
+            color: #ff0;
+            letter-spacing:0.05em;
+            transform: scaleX(1.7) scaleY(1.5);
+            display: inline-block; /* required so transform behaves properly */
+        }
+
+        .header img {
+            position: absolute;
+            left: 15px;         /* adjust as needed */
+            top: 50%;           /* vertical centering */
+            transform: translateY(-50%);
+            pointer-events: none; /* prevents it blocking clicks */
+            height: 75%;
+            border-radius: 7px;
+        }
+
+        .main {
+            background-color: rgba(0, 0, 0, 0.47);
+            padding: 20px;
+            border-radius: 15px;
+            font-family: 'Courier New', monospace;
+            width: 85%;
+        }
+
+        a {
+            color: #F0F;
+            text-decoration-style: wavy;
+        }
+    </style>
+</head>
+<body>
+<div class="header">
+    <img src="vhstape.png">
+    <h1>VCRs</h1>
+    <p>Video Tape Recorders</p>
+</div>
+<br/>
+<div class="main">
+    <h1>Hitachi FX960E</h1>
+    <p>High-End VCR With Tape Navigation, NTSC Playback & Line 19 CC ("Movie Text")</p>
+    <div class="picbox">
+        <a href="hitach.gif" onclick="window.open(this.href, 'win31window', 'width=800,height=169'); return false;">
+            <img src="hitach.gif" alt="Hitachi FX960E" height="100px">
+        </a>
+    </div>
+</div>
+</body>
+</html>
